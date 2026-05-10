@@ -1,0 +1,14 @@
+{
+  "colors": {
+    "primary": "#2D5A27",
+    "secondary": "#4B3621",
+    "accent": "#F4A460",
+    "background": "#F8F9FA",
+    "text": "#1A1A1A",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "headings": "Outfit, sans-serif",
+    "body": "Inter, sans-serif"
+  }
+}
