@@ -111,7 +111,7 @@ header {
 /* Hero Section */
 .hero {
     height: 90vh;
-    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../../hero_tree_service_1778378610842.png');
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('hero.png');
     background-size: cover;
     background-position: center;
     display: flex;

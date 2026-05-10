@@ -2,17 +2,17 @@ const services = [
     {
         title: "Tree Removal",
         desc: "Safe and efficient removal of hazardous or unwanted trees by our certified team.",
-        img: "../../tree_removal_service_1778378625389.png"
+        img: "removal.png"
     },
     {
         title: "Professional Pruning",
         desc: "Precision cutting to enhance the health, safety, and beauty of your valuable trees.",
-        img: "../../hero_tree_service_1778378610842.png"
+        img: "hero.png"
     },
     {
         title: "Stump Grinding",
         desc: "Complete removal of unsightly stumps to restore your landscape and prevent pests.",
-        img: "../../stump_grinding_service_1778378642721.png"
+        img: "stump.png"
     }
 ];
 
